@@ -13,3 +13,6 @@ This item will simply record the position of 2 block positions, and then once gi
 
 -**Setup**:
 To setup a Quarry simply right click 2 block positions using a Quarry Recorder. Then proceed to right click the Quarry Recorder onto a Quarry. Once a Quarry has a Quarry Recorder, you can simply right click a Quarry to start it.
+
+Example:
+![](https://i.imgur.com/S5o3k7l.png)
