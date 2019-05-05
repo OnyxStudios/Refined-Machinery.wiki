@@ -25,3 +25,6 @@ Simply place a Wireless Energy Transmitter, Shift Click it with a Linker tool, t
 To connect Machines to the controller, simply shift click on the machine with a Linker Tool, then shift click a Wireless Energy Controller. That'll proceed to link it.
 
 Once the network is setup that's all you need to really do! 
+
+Example:
+![](https://i.imgur.com/S5o3k7l.png)
