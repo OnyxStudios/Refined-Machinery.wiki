@@ -1,8 +1,13 @@
 Creating a wireless energy system is fairly easy, you need just a few things:
+
 **1**. Something to transfer energy to
+
 **2**. Something that generates energy
+
 **3**. A Linker tool
+
 **4**. A Wireless Energy Transmitter
+
 **5**. A Wireless Energy Controller
 
 -**Linker Tool**:
