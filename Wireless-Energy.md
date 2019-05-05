@@ -27,4 +27,4 @@ To connect Machines to the controller, simply shift click on the machine with a 
 Once the network is setup that's all you need to really do! 
 
 Example:
-![](https://i.imgur.com/S5o3k7l.png)
+![](https://i.imgur.com/UYgWjVV.jpg)
